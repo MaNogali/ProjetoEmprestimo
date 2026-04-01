@@ -1,7 +1,13 @@
+using ProjetoEmprestimo.Repository;
+using ProjetoEmprestimo.Repository.Contract;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+// Adicionar um serviço para injetar os métodos no Controller
+builder.Services.AddScoped<ILivroRepository, LivroRepository>();
 
 var app = builder.Build();
 
