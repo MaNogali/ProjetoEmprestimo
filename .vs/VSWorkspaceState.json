@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\ProjetoEmprestimo",
+    "\\ProjetoEmprestimo\\Controllers",
+    "\\ProjetoEmprestimo\\GerenciaArquivos",
+    "\\ProjetoEmprestimo\\Models",
+    "\\ProjetoEmprestimo\\Properties",
+    "\\ProjetoEmprestimo\\Repository",
+    "\\ProjetoEmprestimo\\Repository\\Contract",
+    "\\ProjetoEmprestimo\\Views"
+  ],
+  "SelectedNode": "\\ProjetoEmprestimo\\Repository\\Contract",
+  "PreviewInSolutionExplorer": false
+}

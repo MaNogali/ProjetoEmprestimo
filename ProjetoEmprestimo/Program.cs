@@ -8,6 +8,8 @@ builder.Services.AddControllersWithViews();
 
 // Adicionar um serviço para injetar os métodos no Controller
 builder.Services.AddScoped<ILivroRepository, LivroRepository>();
+builder.Services.AddScoped<IItemRepository, ItemRepository>();
+
 
 var app = builder.Build();
 

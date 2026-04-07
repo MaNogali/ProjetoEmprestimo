@@ -18,7 +18,15 @@ namespace ProjetoEmprestimo.Repository
 
         public void Cadastrar(Itens item)
         {
-            
+            using (var conexao = new MySqlConnection(_conexaoMySql))
+            {
+                conexao.Open();
+                MySqlCommand cmd = new MySqlCommand("insert into itensEmp values(default, @codEmp, @codLivro)", conexao);
+                cmd.Parameters.Add("@codEmp", MySqlDbType.VarChar).Value = item.codEmp;
+                cmd.Parameters.Add("@codLivro", MySqlDbType.VarChar).Value = item.codLivro;
+                cmd.ExecuteNonQuery();
+                conexao.Close();
+            }
         }
 
         public void Excluir(int Id)
