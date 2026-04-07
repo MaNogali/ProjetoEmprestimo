@@ -3,16 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E39BDC5E-9D29-4F54-9644-B926D86D0F2A}|ProjetoEmprestimo\\ProjetoEmprestimo.csproj|c:\\users\\3mtec\\documents\\gigimarina\\pw3\\projetoemprestimo\\projetoemprestimo\\projetoemprestimo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E39BDC5E-9D29-4F54-9644-B926D86D0F2A}|ProjetoEmprestimo\\ProjetoEmprestimo.csproj|solutionrelative:projetoemprestimo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E39BDC5E-9D29-4F54-9644-B926D86D0F2A}|ProjetoEmprestimo\\ProjetoEmprestimo.csproj|c:\\users\\3mtec\\documents\\gigimarina\\pw3\\projetoemprestimo\\projetoemprestimo\\projetoemprestimo\\repository\\itemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E39BDC5E-9D29-4F54-9644-B926D86D0F2A}|ProjetoEmprestimo\\ProjetoEmprestimo.csproj|solutionrelative:projetoemprestimo\\repository\\itemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E39BDC5E-9D29-4F54-9644-B926D86D0F2A}|ProjetoEmprestimo\\ProjetoEmprestimo.csproj|c:\\users\\3mtec\\documents\\gigimarina\\pw3\\projetoemprestimo\\projetoemprestimo\\projetoemprestimo\\controllers\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E39BDC5E-9D29-4F54-9644-B926D86D0F2A}|ProjetoEmprestimo\\ProjetoEmprestimo.csproj|solutionrelative:projetoemprestimo\\controllers\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{E39BDC5E-9D29-4F54-9644-B926D86D0F2A}|ProjetoEmprestimo\\ProjetoEmprestimo.csproj|c:\\users\\3mtec\\documents\\gigimarina\\pw3\\projetoemprestimo\\projetoemprestimo\\projetoemprestimo\\repository\\contract\\iitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E39BDC5E-9D29-4F54-9644-B926D86D0F2A}|ProjetoEmprestimo\\ProjetoEmprestimo.csproj|solutionrelative:projetoemprestimo\\repository\\contract\\iitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E39BDC5E-9D29-4F54-9644-B926D86D0F2A}|ProjetoEmprestimo\\ProjetoEmprestimo.csproj|c:\\users\\3mtec\\documents\\gigimarina\\pw3\\projetoemprestimo\\projetoemprestimo\\projetoemprestimo\\gerenciaarquivos\\gerenciadorarquivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E39BDC5E-9D29-4F54-9644-B926D86D0F2A}|ProjetoEmprestimo\\ProjetoEmprestimo.csproj|solutionrelative:projetoemprestimo\\gerenciaarquivos\\gerenciadorarquivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E39BDC5E-9D29-4F54-9644-B926D86D0F2A}|ProjetoEmprestimo\\ProjetoEmprestimo.csproj|c:\\users\\3mtec\\documents\\gigimarina\\pw3\\projetoemprestimo\\projetoemprestimo\\projetoemprestimo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E39BDC5E-9D29-4F54-9644-B926D86D0F2A}|ProjetoEmprestimo\\ProjetoEmprestimo.csproj|solutionrelative:projetoemprestimo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E39BDC5E-9D29-4F54-9644-B926D86D0F2A}|ProjetoEmprestimo\\ProjetoEmprestimo.csproj|c:\\users\\3mtec\\documents\\gigimarina\\pw3\\projetoemprestimo\\projetoemprestimo\\projetoemprestimo\\repository\\livrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -51,6 +59,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\ProjetoEmprestimo\\Repository\\ItemRepository.cs",
+              "RelativeDocumentMoniker": "ProjetoEmprestimo\\Repository\\ItemRepository.cs",
+              "ToolTip": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\ProjetoEmprestimo\\Repository\\ItemRepository.cs",
+              "RelativeToolTip": "ProjetoEmprestimo\\Repository\\ItemRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:25:05.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\ProjetoEmprestimo\\Repository\\Contract\\IItemRepository.cs",
+              "RelativeDocumentMoniker": "ProjetoEmprestimo\\Repository\\Contract\\IItemRepository.cs",
+              "ToolTip": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\ProjetoEmprestimo\\Repository\\Contract\\IItemRepository.cs",
+              "RelativeToolTip": "ProjetoEmprestimo\\Repository\\Contract\\IItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:19:53.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\ProjetoEmprestimo\\Program.cs",
               "RelativeDocumentMoniker": "ProjetoEmprestimo\\Program.cs",
@@ -69,14 +103,14 @@
               "RelativeDocumentMoniker": "ProjetoEmprestimo\\Controllers\\LivroController.cs",
               "ToolTip": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\ProjetoEmprestimo\\Controllers\\LivroController.cs",
               "RelativeToolTip": "ProjetoEmprestimo\\Controllers\\LivroController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-01T12:09:13.137Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "GerenciadorArquivo.cs",
               "DocumentMoniker": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\ProjetoEmprestimo\\GerenciaArquivos\\GerenciadorArquivo.cs",
               "RelativeDocumentMoniker": "ProjetoEmprestimo\\GerenciaArquivos\\GerenciadorArquivo.cs",
@@ -89,7 +123,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "LivroRepository.cs",
               "DocumentMoniker": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\ProjetoEmprestimo\\Repository\\LivroRepository.cs",
               "RelativeDocumentMoniker": "ProjetoEmprestimo\\Repository\\LivroRepository.cs",
@@ -97,12 +131,11 @@
               "RelativeToolTip": "ProjetoEmprestimo\\Repository\\LivroRepository.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAcwEwAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-27T13:36:27.158Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-27T13:36:27.158Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "ILivroRepository.cs",
               "DocumentMoniker": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\ProjetoEmprestimo\\Repository\\Contract\\ILivroRepository.cs",
               "RelativeDocumentMoniker": "ProjetoEmprestimo\\Repository\\Contract\\ILivroRepository.cs",
@@ -110,12 +143,11 @@
               "RelativeToolTip": "ProjetoEmprestimo\\Repository\\Contract\\ILivroRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-27T13:28:56.635Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-27T13:28:56.635Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "Emprestimo.cs",
               "DocumentMoniker": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\ProjetoEmprestimo\\Models\\Emprestimo.cs",
               "RelativeDocumentMoniker": "ProjetoEmprestimo\\Models\\Emprestimo.cs",
@@ -123,12 +155,11 @@
               "RelativeToolTip": "ProjetoEmprestimo\\Models\\Emprestimo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-27T12:28:54.415Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-27T12:28:54.415Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "Itens.cs",
               "DocumentMoniker": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\ProjetoEmprestimo\\Models\\Itens.cs",
               "RelativeDocumentMoniker": "ProjetoEmprestimo\\Models\\Itens.cs",
@@ -136,12 +167,11 @@
               "RelativeToolTip": "ProjetoEmprestimo\\Models\\Itens.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-27T12:26:10.112Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-27T12:26:10.112Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "Livro.cs",
               "DocumentMoniker": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\ProjetoEmprestimo\\Models\\Livro.cs",
               "RelativeDocumentMoniker": "ProjetoEmprestimo\\Models\\Livro.cs",
@@ -149,12 +179,11 @@
               "RelativeToolTip": "ProjetoEmprestimo\\Models\\Livro.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-27T12:21:44.321Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-27T12:21:44.321Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\3mtec\\Documents\\GigiMarina\\pw3\\ProjetoEmprestimo\\ProjetoEmprestimo\\ProjetoEmprestimo\\appsettings.json",
               "RelativeDocumentMoniker": "ProjetoEmprestimo\\appsettings.json",
@@ -162,8 +191,7 @@
               "RelativeToolTip": "ProjetoEmprestimo\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABpAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-27T12:16:27.628Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-27T12:16:27.628Z"
             }
           ]
         }

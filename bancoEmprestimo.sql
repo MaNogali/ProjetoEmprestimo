@@ -1,5 +1,6 @@
 create database dbEmprestimo;
 use  dbEmprestimo;
+-- drop database dbEmprestimo;
 
 create table tbUsuario(
 codUsu int primary key auto_increment,
